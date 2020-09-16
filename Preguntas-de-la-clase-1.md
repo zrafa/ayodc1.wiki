@@ -1,3 +1,5 @@
+**(la clase 1 habla sobre las tecnologías con las que se construyen las computadoras, sus limitaciones, las abstracciones con las cuales se puede superar la complejidad que presenta, sobre qué es una arquitectura y qué es una microarquitectura u organización)**
+
 **Un programa utiliza mas memoria que otro por la agrupación de tipo de datos?**
 
 No diría que tanto por el tipo, aunque puede verse así. Es por el TAMAñO de cada dato y la alineación que imponen los procesadores modernos. Pero sí, con eso en mente, agrupando los del mismo tipo ayuda
