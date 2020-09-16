@@ -1,3 +1,5 @@
+(la clase 2 habla sobre diseño lógico y circuitos combinacionales)
+
 **profe lo que hace lb, seria que toma un bit de otro registro o simplemente dice que es con signo ese byte?**
 
 lb : toma un byte (no bit) desde la MEMORIA
