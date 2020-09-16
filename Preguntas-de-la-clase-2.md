@@ -32,9 +32,9 @@ Se puede construir este circuito, como un circuito combinacional. Hago las expre
 
 **profe no entiendo lo de los circuitos, significa que eso es lo que intentan construir en hardware y que termine ejecutando la logica? (imagen de compuertas AND, OR, NOT)**
 
-Belén, para el diseño de circuitos se usan compuertas básicas (que son las de la imagen). Esas compuertes pueden fabricarse con transistores (en la vida real). Combinándolas podés procesar funciones logicas. Y hacer el hardware que prenda o apague señales de salida de acuerdo a las entradas. No es software ni una computadora, aunque sirve para diseñar un procesador por ejemplo (si quisieras). Nosotros lo vemos porque luego queremos ver el diseño del hw de un procesador y ENTENDERLO
+para el diseño de circuitos se usan compuertas básicas (que son las de la imagen). Esas compuertes pueden fabricarse con transistores (en la vida real). Combinándolas podés procesar funciones logicas. Y hacer el hardware que prenda o apague señales de salida de acuerdo a las entradas. No es software ni una computadora, aunque sirve para diseñar un procesador por ejemplo (si quisieras). Nosotros lo vemos porque luego queremos ver el diseño del hw de un procesador y ENTENDERLO
 
-*profe las etiquetas de un dato, referencia al registro de memoria (el numero de registro)***
+**profe las etiquetas de un dato, referencia al registro de memoria (el numero de registro)***
 
 una aclaración antes: si bien el registro es una memoria interna del procesador evitamos relacionar la palabra registro con memoria para no confundir registros del procesador con la memoria principal.
 Dicho esto, la etiqueta hace referencia a una dirección de memoria principal
